@@ -1,0 +1,37 @@
+# Open data: EEG correlates of detection and identification awareness for digits and letters
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Open data: EEG correlates of detection and identification awareness for digits and letters. This deposit contains 39 participant(s); 60 EEG recording(s); task(s): digit, letter, recording. Source record: https://su.figshare.com/articles/dataset/Open_data_EEG_correlates_of_detection_and_identification_awareness_for_digits_and_letters/26879077.
+ABSTRACT A central feature of consciousness is the association between external events and subjective experiences of content. These experiences range from low level (detection) to high level (identification). For example, a visual experience may range from seeing something on a computer screen (detection) to seeing the digit 3 (identification). In research, neural processes that correlate with these experiences are called neural correlates of consciousness (NCCs). In vision, a candidate NCC is the visual awareness negativity (VAN) that is derived from event-related potentials, occurring about 200 ms after stimulus onset over posterior electrode sites. Because previous research does not resolve whether VAN is more sensitive to low-level experiences (detection awareness) than high-level experiences (identification awareness), we conducted two preregistered experiments. In both experiments, two staircases continuously adjusted stimulus opacity to separately target detection awareness and identification awareness. In Experiment 1, subjects viewed either individual digits (N = 15) or individual letters or digits (N = 15). For both types of stimuli, VAN was similarly sensitive to detecti
+
+This BIDS dataset contains 60 recordings (60 BDF) from 39 subject labels, 26.5 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Stefan Wiens. "Open data: EEG correlates of detection and identification awareness for digits and letters". https://su.figshare.com/articles/dataset/Open_data_EEG_correlates_of_detection_and_identification_awareness_for_digits_and_letters/26879077. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Open data: EEG correlates of detection and identification awareness for digits and letters, https://doi.org/10.17045/sthlmuni.26879077.v1 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1016/j.neuropsychologia.2026.109371
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the Swedish Ethical Review Authority (2022-06409-01). ETHICS STATEMENT In accordance with the Declaration of Helsinki, subjects provided their written informed consent (this included their consent that their data would be shared in anonymized form).
+
+## At a glance
+
+- 39 participant(s); 60 EEG recording(s); task(s): digit, letter, recording; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
