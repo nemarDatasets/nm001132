@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Open data: EEG correlates of detection and identification awareness for digits and letters",
+  "description": "This dataset contains raw EEG recordings (BioSemi BDF, 512 Hz) from 39 participants in two preregistered experiments on neural correlates of consciousness. Two staircases adjusted stimulus opacity to target detection awareness and identification awareness separately for digits and letters. The data support tests of whether the visual awareness negativity (VAN) is more sensitive to detection awareness or to identification awareness.",
+  "methods_description": "Participants viewed individual digits or letters while two staircases continuously adjusted stimulus opacity to target detection awareness and identification awareness separately. EEG was recorded with a BioSemi system at 512 Hz and stored as BDF files. Header date, patient and recording fields were anonymised.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Stefan Wiens": {
       "orcid": "0000-0003-4531-4313",
@@ -13,6 +18,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    },
+    {
+      "term": "visual awareness negativity"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "detection awareness"
+    },
+    {
+      "term": "identification awareness"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17045/sthlmuni.26879077.v1",
@@ -35,14 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Open data: EEG correlates of detection and identification awareness for digits and letters",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "9.82 GB (61 files)"
   ],
@@ -51,30 +75,6 @@
     ".json",
     ".tsv",
     ".yml"
-  ],
-  "description": "EEG recordings from two preregistered experiments examining whether the visual awareness negativity (VAN), a candidate neural correlate of consciousness, is more sensitive to detection awareness or to identification awareness. Two staircases adjusted stimulus opacity to separately target detection and identification of briefly presented digits and letters. The dataset contains 60 BDF recordings from 39 participant labels, recorded at 512 Hz with a Biosemi system.",
-  "methods_description": "Event-related potentials were recorded with a Biosemi EEG system at 512 Hz while subjects viewed individual digits or letters. Two staircases continuously adjusted stimulus opacity to target detection awareness and identification awareness separately. Raw BDF files were converted to BIDS without altering the signal.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
-    },
-    {
-      "term": "visual awareness negativity"
-    },
-    {
-      "term": "detection awareness"
-    },
-    {
-      "term": "identification awareness"
-    },
-    {
-      "term": "event-related potentials"
-    }
   ],
   "source_hash": "1cff9a3049cbd5dc0698c83b3e9269cf1de6a63d2d87d0e7df6a1c05eaebcacc"
 }
