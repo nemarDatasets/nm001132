@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: EEG correlates of detection and identification awareness for digits and letters",
-  "description": "EEG recordings from 39 participants examining neural correlates of detection and identification awareness for visually presented digits and letters. Two staircases adjusted stimulus opacity to separately target detection and identification awareness, allowing assessment of whether the visual awareness negativity (VAN) in event-related potentials is more sensitive to low-level or high-level conscious experience. The dataset is a BIDS conversion of raw BDF recordings, totaling about 26.5 hours.",
-  "methods_description": "Subjects viewed individual digits or letters while two staircases continuously adjusted stimulus opacity to target detection awareness and identification awareness. EEG was recorded with a Biosemi system at 512 Hz and stored as BDF files. Header date, patient and recording fields were anonymised, and the signals were otherwise left unmodified.",
+  "description": "BIDS-formatted EEG recordings from 60 healthy adult participants across two preregistered experiments on awareness of visual digits and letters. Participants completed staircase-controlled detection and identification tasks while 64-channel BioSemi ActiveTwo EEG was recorded. The data support research into electrophysiological correlates of conscious awareness and accompany a Neuropsychologia article.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system and 64 scalp electrodes at 512 Hz, with auxiliary physiological channels (GSR, respiration, plethysmograph, temperature) and a photodiode. Participants performed visual digit or letter detection and identification awareness staircase tasks, with events taken from the BioSemi Status trigger channel. Experiment 1 had 31 participants and Experiment 2 had 29.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,21 +23,21 @@
       "term": "EEG"
     },
     {
+      "term": "visual awareness"
+    },
+    {
       "term": "Consciousness",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
     },
     {
-      "term": "visual awareness negativity"
+      "term": "detection"
     },
     {
-      "term": "neural correlates of consciousness"
+      "term": "identification"
     },
     {
       "term": "event-related potentials"
-    },
-    {
-      "term": "detection and identification awareness"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "097192ca210b878b6fe0a463dcde5a5ffd274c5135ece30442e54a0dcbab1067"
+  "source_hash": "0a0dbad5c3d94832caf64b203d2f77cf67521e968818767bba6cbce2308a31ba"
 }
