@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: EEG correlates of detection and identification awareness for digits and letters",
-  "description": "This dataset contains raw EEG recordings (BioSemi BDF, 512 Hz) from 39 participants in two preregistered experiments on neural correlates of consciousness. Two staircases adjusted stimulus opacity to target detection awareness and identification awareness separately for digits and letters. The data support tests of whether the visual awareness negativity (VAN) is more sensitive to detection awareness or to identification awareness.",
-  "methods_description": "Participants viewed individual digits or letters while two staircases continuously adjusted stimulus opacity to target detection awareness and identification awareness separately. EEG was recorded with a BioSemi system at 512 Hz and stored as BDF files. Header date, patient and recording fields were anonymised.",
+  "description": "EEG recordings from 39 participants examining neural correlates of detection and identification awareness for visually presented digits and letters. Two staircases adjusted stimulus opacity to separately target detection and identification awareness, allowing assessment of whether the visual awareness negativity (VAN) in event-related potentials is more sensitive to low-level or high-level conscious experience. The dataset is a BIDS conversion of raw BDF recordings, totaling about 26.5 hours.",
+  "methods_description": "Subjects viewed individual digits or letters while two staircases continuously adjusted stimulus opacity to target detection awareness and identification awareness. EEG was recorded with a Biosemi system at 512 Hz and stored as BDF files. Header date, patient and recording fields were anonymised, and the signals were otherwise left unmodified.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,13 +31,13 @@
       "term": "visual awareness negativity"
     },
     {
+      "term": "neural correlates of consciousness"
+    },
+    {
       "term": "event-related potentials"
     },
     {
-      "term": "detection awareness"
-    },
-    {
-      "term": "identification awareness"
+      "term": "detection and identification awareness"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1cff9a3049cbd5dc0698c83b3e9269cf1de6a63d2d87d0e7df6a1c05eaebcacc"
+  "source_hash": "097192ca210b878b6fe0a463dcde5a5ffd274c5135ece30442e54a0dcbab1067"
 }
