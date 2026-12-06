@@ -19,6 +19,6 @@
   "EthicsApprovals": [
     "The study was approved by the Swedish Ethical Review Authority (2022-06409-01). ETHICS STATEMENT In accordance with the Declaration of Helsinki, subjects provided their written informed consent (this included their consent that their data would be shared in anonymized form)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
