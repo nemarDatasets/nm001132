@@ -1,3 +1,10 @@
+1.0.3 2026-12-06
+  - Separated Experiment 1 (sub-exp1s07..sub-exp1s39, 31 subjects) and Experiment 2 (sub-exp2s01..sub-exp2s29, 29 subjects) into 60 distinct participant directories matching the two independent experiments in Figshare v1 and Wiens (2026).
+  - Replaced placeholder task-recording on all 29 Experiment 2 files with task-digit (small/big digit awareness task) and removed task-recording_events.json.
+  - Retyped BioSemi auxiliary channels (GSR1, GSR2, Erg1, Erg2, Plet, Temp) to MISC across all 60 *_channels.tsv files and populated BioSemi ActiveTwo / CMS-DRL / 50 Hz / 102.4 Hz metadata across all 60 *_eeg.json sidecars.
+  - Added CC-BY-4.0 LICENSE file, pinned SourceDatasets Version='1', trimmed EthicsApprovals to exact verbatim approval sentence, and updated participants.tsv, participants.json, and README.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-06
   - events.tsv: 25520 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
   - events.json: column descriptions added (enrich_events).

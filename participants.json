@@ -1,5 +1,19 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Unique BIDS participant identifier separating Experiment 1 (sub-exp1s07..sub-exp1s39, 31 participants) and Experiment 2 (sub-exp2s01..sub-exp2s29, 29 participants)."
+  },
+  "experiment": {
+    "Description": "Preregistered experiment cohort from Wiens (2026) and Figshare archive ('Experiment 1' vs. 'Experiment 2').",
+    "Levels": {
+      "Experiment 1": "Experiment 1 (Experiment_1.zip, N = 31 recruited subjects pseudo-randomly assigned to digit or letter task).",
+      "Experiment 2": "Experiment 2 (Experiment_2.zip, N = 29 recruited subjects performing the small/big digit task)."
+    }
+  },
+  "task": {
+    "Description": "Assigned visual awareness behavioural task ('digit' or 'letter').",
+    "Levels": {
+      "digit": "Visual digit detection and identification awareness staircase task.",
+      "letter": "Visual letter vs. digit detection and identification awareness staircase task."
+    }
   }
 }

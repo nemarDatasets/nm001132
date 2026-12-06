@@ -9,16 +9,18 @@
   "SourceDatasets": [
     {
       "DOI": "10.17045/sthlmuni.26879077.v1",
-      "URL": "https://su.figshare.com/articles/dataset/Open_data_EEG_correlates_of_detection_and_identification_awareness_for_digits_and_letters/26879077"
+      "URL": "https://su.figshare.com/articles/dataset/Open_data_EEG_correlates_of_detection_and_identification_awareness_for_digits_and_letters/26879077",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuropsychologia.2026.109371",
-    "https://su.figshare.com/articles/dataset/Open_data_EEG_correlates_of_detection_and_identification_awareness_for_digits_and_letters/26879077"
+    "https://su.figshare.com/articles/dataset/Open_data_EEG_correlates_of_detection_and_identification_awareness_for_digits_and_letters/26879077",
+    "https://doi.org/10.17045/sthlmuni.26879077.v1"
   ],
   "EthicsApprovals": [
-    "The study was approved by the Swedish Ethical Review Authority (2022-06409-01). ETHICS STATEMENT In accordance with the Declaration of Helsinki, subjects provided their written informed consent (this included their consent that their data would be shared in anonymized form)."
+    "The study was approved by the Swedish Ethical Review Authority (2022-06409-01)."
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the Stockholm University Figshare dataset v1 (Wiens, 2025, \"Open data: EEG correlates of detection and identification awareness for digits and letters\", https://doi.org/10.17045/sthlmuni.26879077.v1) and the associated article: Wiens, S. (2026). EEG correlates of detection and identification awareness for digits and letters. Neuropsychologia, 222, 109371 (https://doi.org/10.1016/j.neuropsychologia.2026.109371)."
 }
