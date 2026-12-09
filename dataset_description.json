@@ -22,5 +22,6 @@
     "The study was approved by the Swedish Ethical Review Authority (2022-06409-01)."
   ],
   "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the Stockholm University Figshare dataset v1 (Wiens, 2025, \"Open data: EEG correlates of detection and identification awareness for digits and letters\", https://doi.org/10.17045/sthlmuni.26879077.v1) and the associated article: Wiens, S. (2026). EEG correlates of detection and identification awareness for digits and letters. Neuropsychologia, 222, 109371 (https://doi.org/10.1016/j.neuropsychologia.2026.109371)."
+  "HowToAcknowledge": "Please cite the Stockholm University Figshare dataset v1 (Wiens, 2025, \"Open data: EEG correlates of detection and identification awareness for digits and letters\", https://doi.org/10.17045/sthlmuni.26879077.v1) and the associated article: Wiens, S. (2026). EEG correlates of detection and identification awareness for digits and letters. Neuropsychologia, 222, 109371 (https://doi.org/10.1016/j.neuropsychologia.2026.109371).",
+  "DatasetDOI": "10.82901/nemar.nm001132"
 }
