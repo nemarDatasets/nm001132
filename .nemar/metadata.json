@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: EEG correlates of detection and identification awareness for digits and letters",
-  "description": "BIDS-formatted EEG recordings from 60 healthy adult participants across two preregistered experiments on awareness of visual digits and letters. Participants completed staircase-controlled detection and identification tasks while 64-channel BioSemi ActiveTwo EEG was recorded. The data support research into electrophysiological correlates of conscious awareness and accompany a Neuropsychologia article.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system and 64 scalp electrodes at 512 Hz, with auxiliary physiological channels (GSR, respiration, plethysmograph, temperature) and a photodiode. Participants performed visual digit or letter detection and identification awareness staircase tasks, with events taken from the BioSemi Status trigger channel. Experiment 1 had 31 participants and Experiment 2 had 29.",
+  "description": "This dataset provides BIDS-formatted raw 64-channel BioSemi EEG recordings from 60 healthy adults performing visual awareness staircase tasks with digits and letters. Two preregistered experiments examined detection and identification awareness, including small and big digit stimuli. The data accompany a Neuropsychologia article on electrophysiological correlates of detection and identification awareness.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 scalp electrodes in an Electro-Cap International cap, with CMS/DRL reference/ground. Auxiliary channels (GSR, respiration, plethysmograph, temperature, photodiode) and a trigger Status channel were also recorded. Participants performed digit or letter detection and identification tasks with staircase-adjusted stimulus visibility.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,11 +26,6 @@
       "term": "visual awareness"
     },
     {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
-    },
-    {
       "term": "detection"
     },
     {
@@ -38,6 +33,16 @@
     },
     {
       "term": "event-related potentials"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -73,8 +78,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0a0dbad5c3d94832caf64b203d2f77cf67521e968818767bba6cbce2308a31ba"
+  "source_hash": "164e321bba15acd37605cd8d0ce21001bff2a01c9376f9e088d1cb82d40312d6"
 }
