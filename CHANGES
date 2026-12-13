@@ -1,3 +1,6 @@
+1.0.4 2026-12-13
+  - Update metadata date.
+
 1.0.3 2026-12-06
   - Separated Experiment 1 (sub-exp1s07..sub-exp1s39, 31 subjects) and Experiment 2 (sub-exp2s01..sub-exp2s29, 29 subjects) into 60 distinct participant directories matching the two independent experiments in Figshare v1 and Wiens (2026).
   - Replaced placeholder task-recording on all 29 Experiment 2 files with task-digit (small/big digit awareness task) and removed task-recording_events.json.
